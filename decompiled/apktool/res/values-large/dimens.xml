@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="2ls">440.0dip</dimen>
+    <item type="dimen" name="ie">60.000004%</item>
+    <item type="dimen" name="2a4">90.0%</item>
+    <item type="dimen" name="243">60.000004%</item>
+    <item type="dimen" name="15b">90.0%</item>
+    <item type="dimen" name="2dt">55.000008%</item>
+    <item type="dimen" name="1u1">79.99999%</item>
+</resources>

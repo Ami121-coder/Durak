@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="1an" parent="@style/tu" />
+    <style name="2lb" parent="@style/27u" />
+    <style name="hp" parent="@style/24" />
+    <style name="qs" parent="@style/16o">
+        <item name="android:textSize">@dimen/j2</item>
+        <item name="android:paddingVertical">@dimen/255</item>
+    </style>
+    <style name="1ea" parent="@style/16o">
+        <item name="android:textSize">@dimen/2j8</item>
+        <item name="android:textColor">?2bp</item>
+        <item name="android:paddingVertical">@dimen/2jr</item>
+    </style>
+    <style name="ag" parent="@style/16o">
+        <item name="android:textSize">@dimen/1v</item>
+        <item name="android:fontFamily">@font/21o</item>
+        <item name="android:paddingVertical">@dimen/2hp</item>
+    </style>
+    <style name="1ju" parent="@style/16o">
+        <item name="android:textSize">@dimen/je</item>
+        <item name="android:fontFamily">@font/21o</item>
+        <item name="android:paddingVertical">@dimen/107</item>
+    </style>
+    <style name="tu" parent="@style/1io">
+        <item name="1cg">?android:colorError</item>
+    </style>
+    <style name="27u" parent="@style/1b7">
+        <item name="1cg">?android:colorError</item>
+    </style>
+    <style name="24" parent="@style/1jh">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

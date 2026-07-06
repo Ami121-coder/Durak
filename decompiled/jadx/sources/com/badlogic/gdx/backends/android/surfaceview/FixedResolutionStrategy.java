@@ -1,0 +1,19 @@
+package com.badlogic.gdx.backends.android.surfaceview;
+
+import com.badlogic.gdx.backends.android.surfaceview.ResolutionStrategy;
+
+/* loaded from: classes.dex */
+public class FixedResolutionStrategy implements ResolutionStrategy {
+    private final int height;
+    private final int width;
+
+    public FixedResolutionStrategy(int i4, int i5) {
+        this.width = i4;
+        this.height = i5;
+    }
+
+    @Override // com.badlogic.gdx.backends.android.surfaceview.ResolutionStrategy
+    public ResolutionStrategy.MeasuredDimension calcMeasures(int i4, int i5) {
+        return new ResolutionStrategy.MeasuredDimension(this.width, this.height);
+    }
+}

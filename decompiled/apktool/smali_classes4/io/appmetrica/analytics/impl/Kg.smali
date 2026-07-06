@@ -1,0 +1,27 @@
+.class public final Lio/appmetrica/analytics/impl/Kg;
+.super Lio/appmetrica/analytics/impl/Qg;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Lio/appmetrica/analytics/impl/Y4;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lio/appmetrica/analytics/impl/Qg;-><init>(Lio/appmetrica/analytics/impl/Y4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lio/appmetrica/analytics/impl/Q5;)Z
+    .locals 0
+
+    iget-object p1, p0, Lio/appmetrica/analytics/impl/Qg;->a:Lio/appmetrica/analytics/impl/Y4;
+
+    invoke-virtual {p1}, Lio/appmetrica/analytics/impl/Y4;->d()V
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

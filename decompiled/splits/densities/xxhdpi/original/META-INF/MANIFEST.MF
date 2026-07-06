@@ -1,0 +1,221 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: H1hFkPOf6LngqRCzM/ZmyFxKs3c=
+
+Name: res/drawable-anydpi-v21/19ftj8vf.xml
+SHA1-Digest: 4mjWEWMexYvgQ9KvQvVe8Eue/j8=
+
+Name: res/drawable-anydpi-v21/2ffsr.xml
+SHA1-Digest: V75efA5LMia5nmBbKPcfzfnVue4=
+
+Name: res/drawable-anydpi-v21/2fo5l0dy.xml
+SHA1-Digest: 2VJV0Gig33K1w1gVamVTa9+grHY=
+
+Name: res/drawable-anydpi-v21/2ng2etne.xml
+SHA1-Digest: OCv/IiotI0Zo/1RJwyVqNzhGzmA=
+
+Name: res/drawable-anydpi-v21/2vbbopmw.xml
+SHA1-Digest: dtxgOhuxtjndbqXVWaYOQC1R2sU=
+
+Name: res/drawable-anydpi-v21/30hp8dlo.xml
+SHA1-Digest: OKE8J3bDkdOrhgn215Bq8ztmK4s=
+
+Name: res/drawable-anydpi-v21/3hqulmsw.xml
+SHA1-Digest: wLttPbxNxBMUHi5W0tMSCSsleNQ=
+
+Name: res/drawable-anydpi-v21/t0vlulw.xml
+SHA1-Digest: LwtWkzyykvg2hki1V8AU9PvFHMc=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/2mn857q9.png
+SHA1-Digest: qZJ5r4WjzHOKS4ylRK8u9ra+JuQ=
+
+Name: res/drawable-xhdpi-v4/17sb5t0g.png
+SHA1-Digest: Oo7B18hJCbL9AjwW/8iZP/WkeSw=
+
+Name: res/drawable-xhdpi-v4/18tcitb9.png
+SHA1-Digest: QBVhF4bzhpyx/J2uPUarG297Uuc=
+
+Name: res/drawable-xhdpi-v4/1r2h4as9.png
+SHA1-Digest: nulyLsBVbbM8ciGeNpt1vlzwFEY=
+
+Name: res/drawable-xhdpi-v4/20b9vhse.png
+SHA1-Digest: hkUOsReidqQLO9dOIRC9JiMU1ps=
+
+Name: res/drawable-xhdpi-v4/s97a7t9.png
+SHA1-Digest: a+jqiAOM/avXoqrylaLnFL0aTM4=
+
+Name: res/drawable-xhdpi-v4/ue378e9.png
+SHA1-Digest: cp3vXsfZBEW461Ml8/FfXs3fsW8=
+
+Name: res/drawable-xxhdpi-v4/147g4jea.png
+SHA1-Digest: iDd645qy+jKvDB2Y8m7z6BiF9o8=
+
+Name: res/drawable-xxhdpi-v4/14ocsv29.png
+SHA1-Digest: qt462ZAWphNdGRkQWQRQXYGd6oc=
+
+Name: res/drawable-xxhdpi-v4/14tqvj5p.webp
+SHA1-Digest: ZQDRlV2JqsajV7ib+3y6kXoH6Fc=
+
+Name: res/drawable-xxhdpi-v4/1do6qvsn.png
+SHA1-Digest: TKi52KnXan8hdCKT7mE8tR+aGDI=
+
+Name: res/drawable-xxhdpi-v4/1gkb83j9.png
+SHA1-Digest: ixzkdNsIFctsc7eNeMHRaIuF2OY=
+
+Name: res/drawable-xxhdpi-v4/1m3v6f92.png
+SHA1-Digest: RtISXnbBAGpjGKi1fsmlZKRasrE=
+
+Name: res/drawable-xxhdpi-v4/1o8pi8i9.png
+SHA1-Digest: qjffG1ShNlBsWqlhCnHJP9wuc9Q=
+
+Name: res/drawable-xxhdpi-v4/1squck6t.png
+SHA1-Digest: ukMgmhanv9X3NN42dsemp5z12qY=
+
+Name: res/drawable-xxhdpi-v4/24vomi59.png
+SHA1-Digest: xxWV1L4r6naRpgUDh+8RtMfnmkU=
+
+Name: res/drawable-xxhdpi-v4/254mu1m9.png
+SHA1-Digest: 41YFjr+XTcJGJn2/7ebjH0VwheU=
+
+Name: res/drawable-xxhdpi-v4/26npeeg0.png
+SHA1-Digest: UwOgLvyGHR+f7r5QPxkeMhLhsoE=
+
+Name: res/drawable-xxhdpi-v4/291bld19.png
+SHA1-Digest: M1Cf6Nm1J4Ow/UiLKqo/CQLK67E=
+
+Name: res/drawable-xxhdpi-v4/2983n6rl.png
+SHA1-Digest: deQdaKFa9kQ0D6RDBBmQJQ3CE4Y=
+
+Name: res/drawable-xxhdpi-v4/2a377rbl.png
+SHA1-Digest: uUBM4OFEQGeRB9C5L6dUWwUEe0I=
+
+Name: res/drawable-xxhdpi-v4/2b07pb42.webp
+SHA1-Digest: 8JIl8+9EKgOkLhtAiZcKRskAl2Q=
+
+Name: res/drawable-xxhdpi-v4/2e4168l9.png
+SHA1-Digest: LzgQQ9dQ4IGlIhZi3LENjsPtqus=
+
+Name: res/drawable-xxhdpi-v4/2edrpfky.webp
+SHA1-Digest: DcFcRSAzEAtJiz50mvxMmMdPAEk=
+
+Name: res/drawable-xxhdpi-v4/2f66mb9l.png
+SHA1-Digest: LMmIUXCshshPDWeXiEdw33SABpA=
+
+Name: res/drawable-xxhdpi-v4/2ft6r3hn.png
+SHA1-Digest: uwAoUvbmE1KBxhWTALzgCvVno3Q=
+
+Name: res/drawable-xxhdpi-v4/2gun4vt9.png
+SHA1-Digest: UCiLfuxg5ZYmmqaIpGvbI8g1pf8=
+
+Name: res/drawable-xxhdpi-v4/2hcrqlk9.png
+SHA1-Digest: gw7QwBrqgHBwpAVThoM/m5ebFx8=
+
+Name: res/drawable-xxhdpi-v4/2kf1ht49.png
+SHA1-Digest: Pmx9hOQLv5TJT6Ix/cmn0L3SCGc=
+
+Name: res/drawable-xxhdpi-v4/2n23e1k9.png
+SHA1-Digest: lhOZxfOJTX5TROnfkaeysKeD3Rk=
+
+Name: res/drawable-xxhdpi-v4/2oq17e00.png
+SHA1-Digest: m/mgItCwdP3Wc74w6N1fCcG/+4I=
+
+Name: res/drawable-xxhdpi-v4/2p27l9v9.png
+SHA1-Digest: sFp7SQZ2uKeelbueaAqVrx6heJs=
+
+Name: res/drawable-xxhdpi-v4/2pb1o3p5.png
+SHA1-Digest: jrgzp+NmWRmsBRLSciHSoYEnwfI=
+
+Name: res/drawable-xxhdpi-v4/2t77cfr0.png
+SHA1-Digest: l0vfHDB0Ec1IcZnD8gOQ03zqilQ=
+
+Name: res/drawable-xxhdpi-v4/2ti3merd.png
+SHA1-Digest: tRjsseG6wj6FF6VtXFu69Im/6Oo=
+
+Name: res/drawable-xxhdpi-v4/30g77qvn.png
+SHA1-Digest: ZbJ12nMFEV5WZkQPK2bscFebFnk=
+
+Name: res/drawable-xxhdpi-v4/310cu3r9.png
+SHA1-Digest: dlG0yuYOfJvMRJOYksakRGLgVe8=
+
+Name: res/drawable-xxhdpi-v4/34crvpr5.png
+SHA1-Digest: 1YQE1T2k9dJTqMPu+Sd24XiBeng=
+
+Name: res/drawable-xxhdpi-v4/38sden89.png
+SHA1-Digest: RE1+eMDj2jw55Rf9Teb7XtcSfv8=
+
+Name: res/drawable-xxhdpi-v4/39q777u9.png
+SHA1-Digest: ZcLwtapZ9csOSHTytiWhkJEJQbk=
+
+Name: res/drawable-xxhdpi-v4/3bah7v79.png
+SHA1-Digest: e+DHlEG64E49XMeuYBAV666ZNUw=
+
+Name: res/drawable-xxhdpi-v4/3d8dif39.png
+SHA1-Digest: IpZvgBLQFTf7AT1u9kY0/PrOWLg=
+
+Name: res/drawable-xxhdpi-v4/3g9c6pm1.webp
+SHA1-Digest: 4snO0us3cgQrBzXKtdDN7yUwkqw=
+
+Name: res/drawable-xxhdpi-v4/3h3298jp.webp
+SHA1-Digest: QIfz1SobWrSXRIKHgn48vOoc5mk=
+
+Name: res/drawable-xxhdpi-v4/3ji7c5j5.png
+SHA1-Digest: K7wGj5ctKT905EV3DTtfXBRFeMI=
+
+Name: res/drawable-xxhdpi-v4/3mejvji9.png
+SHA1-Digest: ngFSgzW8RCMcZVxK9ncX6s+GFiE=
+
+Name: res/drawable-xxhdpi-v4/3mue9vl9.png
+SHA1-Digest: lWNoMbt/8OklAjzlniZdS3Kvs2k=
+
+Name: res/drawable-xxhdpi-v4/3n85c7h8.png
+SHA1-Digest: mwHVLXd92Q0Jr7QW2j4+7mWr15k=
+
+Name: res/drawable-xxhdpi-v4/3nvpedn8.png
+SHA1-Digest: NOHyoXQG8H4kMAu1DMGEEnDs3HI=
+
+Name: res/drawable-xxhdpi-v4/3oc44rj9.png
+SHA1-Digest: ZZ+lrfDLpwmZpoJ+UPQ1ee9OwIU=
+
+Name: res/drawable-xxhdpi-v4/3plerdb9.png
+SHA1-Digest: EWPoMXJ3VSX+Ec6hO+Gjw2YOV40=
+
+Name: res/drawable-xxhdpi-v4/3pm21agd.png
+SHA1-Digest: TPrRm3xEW7rYlmEN5wvVxGHWhLQ=
+
+Name: res/drawable-xxhdpi-v4/3qtr6219.png
+SHA1-Digest: rMjvxXfETW6cRGf0JDGT/Psty2M=
+
+Name: res/drawable-xxhdpi-v4/542ls99.png
+SHA1-Digest: eglb1lcunSUvRPDoL6K8lY5cvI4=
+
+Name: res/drawable-xxhdpi-v4/6e97ju9.png
+SHA1-Digest: kBw/H0gINyl06UkzFQ5tU+E/IE4=
+
+Name: res/drawable-xxhdpi-v4/6tkrak2.webp
+SHA1-Digest: VE2Qu3W7LyebkRmWYEVajxxFuXE=
+
+Name: res/drawable-xxhdpi-v4/ag3thp9.png
+SHA1-Digest: TQ+q2THY1rxBEUG6TdhaSJhslTA=
+
+Name: res/drawable-xxhdpi-v4/feaapt9.png
+SHA1-Digest: M3/CgAKPvfcaP3NfdT1eLGqPL7Y=
+
+Name: res/drawable-xxhdpi-v4/ibeod5p.png
+SHA1-Digest: pENTX6rBZWsaajJ0lc76pW9CX+U=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: iXxIfPxk2X2LUtPLXsOMJGWjO+I=
+
+Name: res/drawable-xxhdpi-v4/ll94jla.png
+SHA1-Digest: mapmXatvcdTt/89vUoXtOq9Jz68=
+
+Name: res/drawable-xxhdpi-v4/v0tat61.webp
+SHA1-Digest: nWStQcXrC4oGRcQL5IMPJWA6RQQ=
+
+Name: resources.arsc
+SHA1-Digest: O6XuoEeDfpcs7s8bFRoC8WuiJXs=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

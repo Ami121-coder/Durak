@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="5l">48.0dip</dimen>
+    <dimen name="na">12.0dip</dimen>
+    <dimen name="245">14.0dip</dimen>
+</resources>

@@ -1,0 +1,538 @@
+version: 2.10.0
+apkFileName: com.rstgames.durak.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 23
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 103
+  versionName: 1.11.5
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  androidsupportmultidexversion.txt: 0
+  billing.properties: 8
+  client_analytics.proto: 8
+  core-common.properties: 8
+  firebase-encoders-json.properties: 8
+  firebase-encoders-proto.properties: 8
+  firebase-encoders.properties: 8
+  firebase-iid-interop.properties: 8
+  firebase-measurement-connector.properties: 8
+  integrity.properties: 8
+  messaging_event.proto: 8
+  messaging_event_extension.proto: 8
+  play-services-ads-api.properties: 8
+  play-services-ads-identifier.properties: 8
+  play-services-ads.properties: 8
+  play-services-appset.properties: 8
+  play-services-auth-api-phone.properties: 8
+  play-services-auth-base.properties: 8
+  play-services-auth.properties: 8
+  play-services-base.properties: 8
+  play-services-basement.properties: 8
+  play-services-cloud-messaging.properties: 8
+  play-services-cronet.properties: 8
+  play-services-fido.properties: 8
+  play-services-location.properties: 8
+  play-services-measurement-base.properties: 8
+  play-services-measurement-sdk-api.properties: 8
+  play-services-places-placereport.properties: 8
+  play-services-stats.properties: 8
+  play-services-tasks.properties: 8
+  user-messaging-platform.properties: 8
+  com/badlogic/gdx.gwt.xml: 8
+  com/badlogic/gdx/graphics/g3d/particles/particles.fragment.glsl: 8
+  com/badlogic/gdx/graphics/g3d/particles/particles.vertex.glsl: 8
+  com/badlogic/gdx/graphics/g3d/shaders/default.fragment.glsl: 8
+  com/badlogic/gdx/graphics/g3d/shaders/default.vertex.glsl: 8
+  com/badlogic/gdx/graphics/g3d/shaders/depth.fragment.glsl: 8
+  com/badlogic/gdx/graphics/g3d/shaders/depth.vertex.glsl: 8
+  com/badlogic/gdx/utils/JsonReader.rl: 8
+  com/badlogic/gdx/utils/JsonSkimmer.rl: 8
+  com/badlogic/gdx/utils/XmlReader.rl: 8
+  com/badlogic/gdx/utils/lsans-15.fnt: 8
+  com/badlogic/gdx/utils/lsans-15.png: 0
+  google/protobuf/any.proto: 8
+  google/protobuf/api.proto: 8
+  google/protobuf/duration.proto: 8
+  google/protobuf/empty.proto: 8
+  google/protobuf/field_mask.proto: 8
+  google/protobuf/source_context.proto: 8
+  google/protobuf/struct.proto: 8
+  google/protobuf/timestamp.proto: 8
+  google/protobuf/type.proto: 8
+  google/protobuf/wrappers.proto: 8
+  okhttp3/internal/publicsuffix/NOTICE: 8
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: 0
+  src/google/protobuf/any.proto: 8
+  src/google/protobuf/api.proto: 8
+  src/google/protobuf/duration.proto: 8
+  src/google/protobuf/empty.proto: 8
+  src/google/protobuf/field_mask.proto: 8
+  src/google/protobuf/source_context.proto: 8
+  src/google/protobuf/struct.proto: 8
+  src/google/protobuf/timestamp.proto: 8
+  src/google/protobuf/type.proto: 8
+  src/google/protobuf/wrappers.proto: 8
+doNotCompress:
+- resources.arsc
+- META-INF/androidx.activity_activity-ktx.version
+- META-INF/androidx.activity_activity.version
+- META-INF/androidx.annotation_annotation-experimental.version
+- META-INF/androidx.appcompat_appcompat-resources.version
+- META-INF/androidx.appcompat_appcompat.version
+- META-INF/androidx.browser_browser.version
+- META-INF/androidx.constraintlayout_constraintlayout.version
+- META-INF/androidx.core_core-ktx.version
+- META-INF/androidx.core_core.version
+- META-INF/androidx.cursoradapter_cursoradapter.version
+- META-INF/androidx.customview_customview-poolingcontainer.version
+- META-INF/androidx.customview_customview.version
+- META-INF/androidx.datastore_datastore-core.version
+- META-INF/androidx.datastore_datastore-preferences-core.version
+- META-INF/androidx.datastore_datastore-preferences.version
+- META-INF/androidx.datastore_datastore.version
+- META-INF/androidx.documentfile_documentfile.version
+- META-INF/androidx.drawerlayout_drawerlayout.version
+- META-INF/androidx.emoji2_emoji2-views-helper.version
+- META-INF/androidx.emoji2_emoji2.version
+- META-INF/androidx.exifinterface_exifinterface.version
+- META-INF/androidx.fragment_fragment.version
+- META-INF/androidx.interpolator_interpolator.version
+- META-INF/androidx.legacy_legacy-support-core-utils.version
+- META-INF/androidx.loader_loader.version
+- META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version
+- META-INF/androidx.print_print.version
+- META-INF/androidx.privacysandbox.ads_ads-adservices-java.version
+- META-INF/androidx.privacysandbox.ads_ads-adservices.version
+- META-INF/androidx.profileinstaller_profileinstaller.version
+- META-INF/androidx.recyclerview_recyclerview.version
+- META-INF/androidx.room_room-runtime.version
+- META-INF/androidx.savedstate_savedstate-ktx.version
+- META-INF/androidx.savedstate_savedstate.version
+- META-INF/androidx.sqlite_sqlite-framework.version
+- META-INF/androidx.sqlite_sqlite.version
+- META-INF/androidx.startup_startup-runtime.version
+- META-INF/androidx.tracing_tracing.version
+- META-INF/androidx.transition_transition.version
+- META-INF/androidx.vectordrawable_vectordrawable-animated.version
+- META-INF/androidx.vectordrawable_vectordrawable.version
+- META-INF/androidx.versionedparcelable_versionedparcelable.version
+- META-INF/androidx.viewpager2_viewpager2.version
+- META-INF/androidx.viewpager_viewpager.version
+- META-INF/androidx.webkit_webkit.version
+- META-INF/androidx.work_work-runtime-ktx.version
+- META-INF/androidx.work_work-runtime.version
+- META-INF/kotlinx_coroutines_android.version
+- META-INF/kotlinx_coroutines_core.version
+- META-INF/kotlinx_coroutines_play_services.version
+- META-INF/services/kotlinx.coroutines.k0
+- META-INF/services/w7.o
+- assets/assets.dat
+- assets/ad-viewer/omid-session-client-v1.js
+- assets/ad-viewer/omsdk-v1.js
+- png
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fonts/Arial.ttf
+- assets/fonts/Lobster.ttf
+- assets/iads/controllerVersion
+- assets/iads/index.css
+- assets/iads/index.html
+- assets/iads/index.js
+- assets/iads/mobileController.html
+- assets/iads/mobileController.min.css
+- assets/iads/sdk_controller.min.gz.js
+- assets/languages/languages.xml
+- assets/packs/big_textures/cards.pack
+- assets/packs/big_textures/cards_grey.pack
+- assets/packs/big_textures/cards_shirt_bicycle.pack
+- assets/packs/big_textures/cards_shirt_bicycle_grey.pack
+- assets/packs/big_textures/cards_shirt_fairytale.pack
+- assets/packs/big_textures/cards_shirt_fairytale_grey.pack
+- assets/packs/big_textures/cards_shirt_rstyle.pack
+- assets/packs/big_textures/cards_shirt_rstyle_grey.pack
+- assets/packs/big_textures/splash.pack
+- assets/packs/general_textures/appTexture4444.pack
+- assets/packs/general_textures/appTexture8888.pack
+- assets/packs/small_textures/cards.pack
+- assets/packs/small_textures/cards_grey.pack
+- assets/packs/small_textures/cards_shirt_bicycle.pack
+- assets/packs/small_textures/cards_shirt_bicycle_grey.pack
+- assets/packs/small_textures/cards_shirt_fairytale.pack
+- assets/packs/small_textures/cards_shirt_fairytale_grey.pack
+- assets/packs/small_textures/cards_shirt_rstyle.pack
+- assets/packs/small_textures/cards_shirt_rstyle_grey.pack
+- assets/packs/small_textures/splash.pack
+- ogg
+- res/anim/1kl.xml
+- res/anim/17g.xml
+- res/anim/207.xml
+- res/anim/gb.xml
+- res/anim/o5.xml
+- res/anim/11f.xml
+- res/anim/1a.xml
+- res/anim/100.xml
+- res/anim/10f.xml
+- res/anim/1c3.xml
+- res/anim/2h1.xml
+- res/anim/23i.xml
+- res/anim/nf.xml
+- res/anim/13a.xml
+- res/anim/20k.xml
+- res/anim/11c.xml
+- res/anim/pg.xml
+- res/anim/1ek.xml
+- res/anim/uj.xml
+- res/anim/1ah.xml
+- res/anim/232.xml
+- res/anim/v4.xml
+- res/anim/hn.xml
+- res/anim/mm.xml
+- res/anim/16r.xml
+- res/anim/8p.xml
+- res/anim/2ce.xml
+- res/animator/111.xml
+- res/animator/pc.xml
+- res/animator/140.xml
+- res/animator/14.xml
+- res/animator/no.xml
+- res/animator/23r.xml
+- res/color/ij.xml
+- res/color/nm.xml
+- res/color/15v.xml
+- res/color/1qh.xml
+- res/color/gm.xml
+- res/color/6u.xml
+- res/color/1lt.xml
+- res/color/2h0.xml
+- res/color/2fc.xml
+- res/color/108.xml
+- res/color/2ll.xml
+- res/color/ug.xml
+- res/color/2c4.xml
+- res/color/fv.xml
+- res/color/1t3.xml
+- res/color/6h.xml
+- res/color/285.xml
+- res/color/19c.xml
+- res/color/28n.xml
+- res/color/lr.xml
+- res/color/gh.xml
+- res/color/3p.xml
+- res/color/294.xml
+- res/color/ev.xml
+- res/color/2hg.xml
+- res/drawable/h5.xml
+- res/drawable/1ni.xml
+- res/drawable/1sl.xml
+- res/drawable/282.xml
+- res/drawable/1ck.xml
+- res/drawable/common_google_signin_btn_text_dark.xml
+- res/drawable/1ug.xml
+- res/drawable/2co.xml
+- res/drawable/17v.xml
+- res/drawable/ru.xml
+- res/drawable/2di.xml
+- res/drawable/18h.xml
+- res/drawable/qg.xml
+- res/drawable/q6.xml
+- res/drawable/5u.xml
+- res/drawable/1sh.xml
+- res/drawable/1j5.xml
+- res/drawable/1sa.xml
+- res/drawable/19l.xml
+- res/drawable/248.xml
+- res/drawable/9d.xml
+- res/drawable/2dg.xml
+- res/drawable/27o.xml
+- res/drawable/f2.xml
+- res/drawable/1m8.xml
+- res/drawable/1qc.xml
+- res/drawable/r2.xml
+- res/drawable/2hf.xml
+- res/drawable/16g.xml
+- res/drawable/1pl.xml
+- res/drawable/65.xml
+- res/drawable/nd.xml
+- res/drawable/ut.xml
+- res/drawable/hm.xml
+- res/drawable/k1.xml
+- res/drawable/1nv.xml
+- res/drawable/2a8.xml
+- res/drawable/2s.xml
+- res/drawable/ip.xml
+- res/drawable/254.xml
+- res/drawable/ts.xml
+- res/drawable/3o.xml
+- res/drawable/160.xml
+- res/drawable/3n.xml
+- res/drawable/16m.xml
+- res/drawable/1eq.xml
+- res/drawable/2dh.xml
+- res/drawable/1hg.xml
+- res/drawable/2aa.xml
+- res/drawable/22g.xml
+- res/drawable/13i.xml
+- res/drawable/1af.xml
+- res/drawable/9f.xml
+- res/drawable/23p.xml
+- res/drawable/1bo.xml
+- res/drawable/common_google_signin_btn_text_dark_focused.xml
+- res/drawable/gs.xml
+- res/drawable/2ja.xml
+- res/drawable/ab.xml
+- res/drawable/to.xml
+- res/drawable/15l.xml
+- res/drawable/1r0.xml
+- res/drawable/1a9.xml
+- res/drawable/1eo.xml
+- res/drawable/21c.xml
+- res/drawable/2l5.xml
+- res/drawable/iv.xml
+- res/drawable/1un.xml
+- res/drawable/12k.xml
+- res/drawable/lp.xml
+- res/drawable/17j.xml
+- res/drawable/1hs.xml
+- res/drawable/1ka.xml
+- res/drawable/22u.xml
+- res/drawable/1ph.xml
+- res/drawable/1d1.xml
+- res/drawable/224.xml
+- res/drawable/pi.xml
+- res/drawable/am.xml
+- res/drawable/3a.xml
+- res/drawable/1r1.xml
+- res/drawable/lh.xml
+- res/drawable/2h9.xml
+- res/drawable/5k.xml
+- res/drawable/qk.xml
+- res/drawable/nk.xml
+- res/drawable/16n.xml
+- res/drawable/aq.xml
+- res/drawable/common_google_signin_btn_text_light.xml
+- res/drawable/js.xml
+- res/drawable/3q.xml
+- res/drawable/2br.xml
+- res/drawable/26b.xml
+- res/drawable/20f.xml
+- res/drawable/q1.xml
+- res/drawable/common_google_signin_btn_text_light_focused.xml
+- res/drawable/v1.xml
+- res/drawable/183.xml
+- res/drawable/h7.xml
+- res/drawable/182.xml
+- res/drawable/1pd.xml
+- res/drawable/1k2.xml
+- res/drawable/10u.xml
+- res/drawable/ob.xml
+- res/drawable/cv.xml
+- res/drawable/2d9.xml
+- res/drawable/13h.xml
+- res/drawable/qv.xml
+- res/drawable/k9.xml
+- res/drawable/23g.xml
+- res/drawable/1hl.xml
+- res/drawable/1r6.xml
+- res/drawable/222.xml
+- res/drawable/26h.xml
+- res/drawable/2e9.xml
+- res/drawable/1c9.xml
+- res/drawable/1bd.xml
+- res/drawable/1fq.xml
+- res/drawable/76.xml
+- res/drawable/jb.xml
+- res/drawable/26.xml
+- res/drawable/1ti.xml
+- res/drawable/2eo.xml
+- res/drawable/ll.xml
+- res/drawable/4q.xml
+- res/drawable/24s.xml
+- res/drawable/2db.xml
+- res/drawable/kp.xml
+- res/drawable/1tm.xml
+- res/drawable/2l4.xml
+- res/drawable/af.xml
+- res/drawable/29f.xml
+- res/drawable/ir.xml
+- res/drawable/1dj.xml
+- res/drawable/n4.xml
+- res/drawable/259.xml
+- res/drawable/1q7.xml
+- res/drawable/1o4.xml
+- res/drawable/7m.xml
+- res/drawable/qf.xml
+- res/drawable/289.xml
+- res/drawable/2gm.xml
+- res/drawable/2av.xml
+- res/drawable/1in.xml
+- res/drawable/2m0.xml
+- res/drawable/sq.xml
+- res/drawable/is.xml
+- res/drawable/b1.xml
+- res/drawable/2ji.xml
+- res/drawable/ek.xml
+- res/drawable/im.xml
+- res/drawable/1p7.xml
+- res/drawable/1fk.xml
+- res/drawable/1i.xml
+- res/drawable/rc.xml
+- res/drawable/63.xml
+- res/drawable/c9.xml
+- res/drawable/1n7.xml
+- res/drawable/oe.xml
+- res/drawable/lm.xml
+- res/drawable/18q.xml
+- res/drawable/it.xml
+- res/drawable/258.xml
+- res/drawable/pj.xml
+- res/drawable/9q.xml
+- res/drawable/4m.xml
+- res/drawable/1nj.xml
+- res/drawable-anydpi/eo.xml
+- res/drawable-anydpi-v24/dv.xml
+- res/drawable-anydpi-v24/44.xml
+- res/drawable-anydpi-v24/ss.xml
+- res/drawable/1hv.xml
+- res/drawable/1d4.xml
+- res/drawable/1p.xml
+- res/drawable/bl.xml
+- res/drawable/2gr.xml
+- res/drawable/1v8.xml
+- res/drawable/hl.xml
+- res/drawable-watch/1p7.xml
+- res/drawable-watch/1bo.xml
+- res/drawable-watch/2gr.xml
+- res/drawable-watch/ll.xml
+- res/font/ha.xml
+- res/font/22e.ttf
+- res/font/142.xml
+- res/font/14i.ttf
+- res/font/1rr.ttf
+- res/font/1s.ttf
+- res/font/1sn.ttf
+- res/font/8n.xml
+- res/font/19t.xml
+- res/font/21o.xml
+- res/interpolator/25o.xml
+- res/interpolator/1iu.xml
+- res/interpolator/146.xml
+- res/interpolator/2fk.xml
+- res/interpolator/gc.xml
+- res/interpolator/ih.xml
+- res/interpolator/247.xml
+- res/layout/eb.xml
+- res/layout/1ji.xml
+- res/layout/2lt.xml
+- res/layout/2l3.xml
+- res/layout/hg.xml
+- res/layout/272.xml
+- res/layout/1qi.xml
+- res/layout/2dd.xml
+- res/layout/16q.xml
+- res/layout/2jq.xml
+- res/layout/45.xml
+- res/layout/83.xml
+- res/layout/2de.xml
+- res/layout/tm.xml
+- res/layout/1t6.xml
+- res/layout/1mb.xml
+- res/layout/8a.xml
+- res/layout/1h3.xml
+- res/layout/2gb.xml
+- res/layout/mq.xml
+- res/layout/275.xml
+- res/layout/1jr.xml
+- res/layout/pn.xml
+- res/layout/mp.xml
+- res/layout/2fu.xml
+- res/layout/h3.xml
+- res/layout/1n8.xml
+- res/layout/1hq.xml
+- res/layout/25c.xml
+- res/layout/li.xml
+- res/layout/rq.xml
+- res/layout/7s.xml
+- res/layout/jp.xml
+- res/layout/ql.xml
+- res/layout/173.xml
+- res/layout/1rm.xml
+- res/layout/activity_reply.xml
+- res/layout/1i8.xml
+- res/layout/28j.xml
+- res/layout/11k.xml
+- res/layout/295.xml
+- res/layout/2e3.xml
+- res/layout/tb.xml
+- res/layout/mh.xml
+- res/layout/1vc.xml
+- res/layout/114.xml
+- res/layout/1cn.xml
+- res/layout/1o6.xml
+- res/layout/2c3.xml
+- res/layout/tg.xml
+- res/layout/2bo.xml
+- res/layout/7e.xml
+- res/layout/dk.xml
+- res/layout/custom.xml
+- res/layout/1t2.xml
+- res/layout/2e4.xml
+- res/layout/main.xml
+- res/layout/1v3.xml
+- res/layout/15q.xml
+- res/layout/1ku.xml
+- res/layout/28i.xml
+- res/layout/1jp.xml
+- res/layout/213.xml
+- res/layout/57.xml
+- res/layout/1sm.xml
+- res/layout/g8.xml
+- res/layout/1i3.xml
+- res/layout/1pq.xml
+- res/layout/1cs.xml
+- res/layout/h9.xml
+- res/layout/ou.xml
+- res/layout/bp.xml
+- res/layout/55.xml
+- res/layout/ok.xml
+- res/layout/nq.xml
+- res/layout/293.xml
+- res/layout/2d1.xml
+- res/layout/2bn.xml
+- res/layout/154.xml
+- res/layout/14t.xml
+- res/layout/23k.xml
+- res/layout-v26/275.xml
+- res/layout-watch/1i8.xml
+- res/layout-watch/ql.xml
+- res/raw/21h
+- res/raw/1nq.xml
+- res/raw/27t
+- res/raw/gq.crt
+- res/raw/1h6.binarypb
+- res/raw/1o3
+- res/raw/2g1
+- res/raw/2fv.xml
+- mp3
+- res/raw/21g
+- res/raw/1g7
+- res/raw/1qb
+- res/raw/8l
+- res/raw/hi.crt
+- res/raw/10m
+- res/raw/267.xml
+- res/raw/1o2
+- res/raw/cm
+- res/xml/2ip.xml
+- res/xml/1cl.xml

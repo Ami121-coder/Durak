@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="1gb" format="integer" />
+    <attr name="1u7" format="reference" />
+    <attr name="1jg" format="reference" />
+    <attr name="1t" format="reference" />
+    <attr name="j3" format="reference" />
+    <attr name="2c6" format="dimension">
+        <enum name="136" value="0" />
+    </attr>
+    <attr name="6p" format="reference" />
+    <attr name="o" format="reference" />
+    <attr name="u3" format="reference" />
+    <attr name="1bf" format="reference" />
+    <attr name="d3" format="reference" />
+    <attr name="ua" format="reference" />
+    <attr name="21m" format="reference" />
+    <attr name="6s" format="reference" />
+    <attr name="1j3" format="reference" />
+    <attr name="k" format="reference" />
+    <attr name="kb" format="reference" />
+    <attr name="169" format="reference|color" />
+    <attr name="b2" format="reference" />
+    <attr name="1jd" format="reference" />
+    <attr name="jt" format="string" />
+    <attr name="1a0" format="reference" />
+    <attr name="2gj" format="reference" />
+    <attr name="r7" format="reference" />
+    <attr name="2q" format="reference" />
+    <attr name="1mp" format="reference" />
+    <attr name="2ks" format="reference" />
+    <attr name="26i" format="reference" />
+    <attr name="3e" format="reference" />
+    <attr name="tv" format="reference" />
+    <attr name="pm" format="reference" />
+    <attr name="1nc" format="reference" />
+    <attr name="1gk" format="reference" />
+    <attr name="vk" format="reference" />
+    <attr name="1ag" format="reference" />
+    <attr name="kt" format="string" />
+    <attr name="8h" format="string" />
+    <attr name="28q" format="reference" />
+    <attr name="rt" format="string" />
+    <attr name="2la" format="string" />
+    <attr name="121" format="string" />
+    <attr name="1cf" format="reference" />
+    <attr name="bi" format="boolean" />
+    <attr name="fd" format="reference" />
+    <attr name="1od" format="reference" />
+    <attr name="jg" format="boolean" />
+    <attr name="1o9" format="float" />
+    <attr name="1pr">
+        <flag name="101" value="0x00010000" />
+        <flag name="ls" value="0x00001000" />
+        <flag name="1kv" value="0x00000002" />
+        <flag name="110" value="0x00000001" />
+        <flag name="n" value="0x00000004" />
+        <flag name="1la" value="0x00000008" />
+    </attr>
+    <attr name="i3" format="reference" />
+    <attr name="246">
+        <enum name="o7" value="0" />
+        <enum name="il" value="1" />
+        <enum name="2ga" value="2" />
+        <enum name="11o" value="3" />
+        <enum name="1ct" value="4" />
+    </attr>
+    <attr name="206" format="reference" />
+    <attr name="21v" format="boolean" />
+    <attr name="11i">
+        <enum name="6o" value="0" />
+        <enum name="91" value="1" />
+        <enum name="aa" value="2" />
+    </attr>
+    <attr name="21d" format="dimension" />
+    <attr name="1bp" format="dimension" />
+    <attr name="2e2" format="string" />
+    <attr name="ge">
+        <enum name="2in" value="0" />
+        <enum name="27k" value="1" />
+    </attr>
+    <attr name="9k" format="reference" />
+    <attr name="1pi" format="dimension" />
+    <attr name="1l7" format="dimension" />
+    <attr name="2b1" format="reference" />
+    <attr name="1g" format="dimension" />
+    <attr name="2ar">
+        <enum name="2ek" value="0" />
+        <enum name="rf" value="1" />
+    </attr>
+    <attr name="1r9">
+        <enum name="2ek" value="0" />
+        <enum name="s2" value="1" />
+        <enum name="4o" value="2" />
+        <enum name="14h" value="3" />
+        <enum name="c2" value="4" />
+    </attr>
+    <attr name="1ns" format="reference" />
+    <attr name="7j" format="reference|color" />
+    <attr name="l7" format="reference|color" />
+    <attr name="195" format="color" />
+    <attr name="9s">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="nl" format="dimension" />
+    <attr name="21s" format="boolean" />
+    <attr name="7h">
+        <enum name="qt" value="0" />
+        <enum name="22o" value="1" />
+        <enum name="18m" value="2" />
+        <enum name="1dd" value="3" />
+        <enum name="ig" value="5" />
+        <enum name="1be" value="6" />
+    </attr>
+    <attr name="19r" format="dimension" />
+    <attr name="1g9" format="float" />
+    <attr name="2ef" format="reference" />
+    <attr name="1b0" format="dimension" />
+    <attr name="1hf" format="float" />
+    <attr name="180" format="reference" />
+    <attr name="1g0" format="float" />
+    <attr name="2bq" format="reference" />
+    <attr name="10" format="reference" />
+    <attr name="1rb" format="reference" />
+    <attr name="1q8" format="reference" />
+    <attr name="21n" format="reference" />
+    <attr name="1q3" format="reference" />
+    <attr name="1v9">
+        <flag name="1hr" value="0x00000010" />
+        <flag name="18m" value="0x00000030" />
+        <flag name="1dd" value="0x00000050" />
+    </attr>
+    <attr name="1eg" format="dimension" />
+    <attr name="1tu" format="reference" />
+    <attr name="1bb" format="reference">
+        <enum name="9o" value="0" />
+        <enum name="13o" value="1" />
+        <enum name="1tv" value="2" />
+    </attr>
+    <attr name="1ua" format="reference" />
+    <attr name="1rt" format="reference" />
+    <attr name="1hi" format="color" />
+    <attr name="2hn">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="2b6" format="reference" />
+    <attr name="1ud">
+        <enum name="22t" value="4" />
+        <enum name="1bk" value="8" />
+    </attr>
+    <attr name="205" format="reference" />
+    <attr name="1e8" format="reference" />
+    <attr name="18j" format="boolean" />
+    <attr name="2dk" format="reference" />
+    <attr name="1g8" format="reference" />
+    <attr name="1n1">
+        <enum name="1ft" value="1" />
+        <enum name="1mr" value="2" />
+    </attr>
+    <attr name="10e" format="float" />
+    <attr name="d" format="float" />
+    <attr name="p" format="boolean" />
+    <attr name="1h2" format="reference" />
+    <attr name="1tb" format="color" />
+    <attr name="1hp">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="1l5" format="reference" />
+    <attr name="8m" format="reference" />
+    <attr name="1kn" format="boolean" />
+    <attr name="1n2" format="dimension" />
+    <attr name="2ha" format="string" />
+    <attr name="2hl" format="float" />
+    <attr name="3t" format="dimension" />
+    <attr name="f3" format="string" />
+    <attr name="2jd" format="reference" />
+    <attr name="1pg" format="reference" />
+    <attr name="14r">
+        <flag name="2c0" value="0x00000011" />
+        <flag name="2c8" value="0x00000001" />
+        <flag name="uq" value="0x00000010" />
+        <flag name="4o" value="0x00000100" />
+        <flag name="s2" value="0x00001000" />
+    </attr>
+    <attr name="vp" format="reference" />
+    <attr name="bo" format="reference" />
+    <attr name="o9" format="string" />
+    <attr name="qc" format="reference" />
+    <attr name="13" format="dimension" />
+    <attr name="1mk" format="color" />
+    <attr name="2cr" format="color" />
+    <attr name="123" format="color" />
+    <attr name="ht" format="color" />
+    <attr name="1qd" format="color" />
+    <attr name="18r" format="color" />
+    <attr name="c5" format="color" />
+    <attr name="1cg" format="reference|color" />
+    <attr name="3j" format="color" />
+    <attr name="86" format="color" />
+    <attr name="d2" format="reference">
+        <enum name="1dr" value="0" />
+        <enum name="bg" value="1" />
+        <enum name="t4" value="2" />
+    </attr>
+    <attr name="4n" format="color" />
+    <attr name="171" format="reference" />
+    <attr name="15e">
+        <enum name="2ek" value="0" />
+        <enum name="22o" value="1" />
+        <enum name="qt" value="2" />
+        <enum name="11d" value="3" />
+        <enum name="13l" value="4" />
+    </attr>
+    <attr name="i0" format="reference" />
+    <attr name="2eg" format="reference" />
+    <attr name="12p" format="reference" />
+    <attr name="1qv" format="string" />
+    <attr name="14d" format="string" />
+    <attr name="1b" format="reference" />
+    <attr name="2h5" format="reference" />
+    <attr name="k4" format="string" />
+    <attr name="249" format="dimension" />
+    <attr name="29q" format="dimension" />
+    <attr name="1pp" format="dimension" />
+    <attr name="5o" format="dimension" />
+    <attr name="bc" format="dimension" />
+    <attr name="2hc" format="dimension" />
+    <attr name="1ai" format="float" />
+    <attr name="ko" format="reference" />
+    <attr name="2ik" format="float" />
+    <attr name="1qs" format="string" />
+    <attr name="2au" format="reference" />
+    <attr name="1hc">
+        <enum name="2c7" value="0" />
+        <enum name="1or" value="1" />
+    </attr>
+    <attr name="133" format="boolean" />
+    <attr name="5j" format="color" />
+    <attr name="cn" format="color" />
+    <attr name="uf" format="dimension" />
+    <attr name="cd" format="float" />
+    <attr name="20" format="integer" />
+    <attr name="a8" format="reference" />
+    <attr name="1" format="dimension" />
+    <attr name="bv" format="reference" />
+    <attr name="1b2" format="string" />
+    <attr name="qm" format="reference|color" />
+    <attr name="2le" format="reference|color" />
+    <attr name="1sq" format="reference|color" />
+    <attr name="125" format="reference|color" />
+    <attr name="2ht" format="reference|color" />
+    <attr name="19q" format="reference|color" />
+    <attr name="2bp" format="reference|color" />
+    <attr name="1dq" format="reference|color" />
+    <attr name="cr" format="integer" />
+    <attr name="2dn" format="string" />
+    <attr name="lt" format="reference" />
+    <attr name="1kp" format="float" />
+    <attr name="v9" format="float" />
+    <attr name="2ee" format="reference" />
+    <attr name="8f" format="dimension" />
+    <attr name="j8" format="dimension" />
+    <attr name="1kj" format="reference" />
+    <attr name="22c">
+        <flag name="2ek" value="0x00000000" />
+        <flag name="l6" value="0x00000001" />
+        <flag name="2cm" value="0x00000002" />
+        <flag name="qj" value="0x00000004" />
+        <flag name="showTitle" value="0x00000008" />
+        <flag name="15a" value="0x00000010" />
+        <flag name="2cb" value="0x00000020" />
+    </attr>
+    <attr name="2cl" format="reference" />
+    <attr name="m" format="reference" />
+    <attr name="1qa" format="reference" />
+    <attr name="gk" format="reference" />
+    <attr name="1kh" format="reference" />
+    <attr name="27s" format="reference" />
+    <attr name="1uv" format="dimension" />
+    <attr name="5c" format="reference" />
+    <attr name="23c">
+        <enum name="2lm" value="0" />
+        <enum name="262" value="1" />
+        <enum name="1me" value="2" />
+        <enum name="1ih" value="3" />
+        <enum name="2k" value="4" />
+        <enum name="2lp" value="5" />
+        <enum name="1f8" value="6" />
+        <enum name="2lj" value="7" />
+    </attr>
+    <attr name="1fl" format="float" />
+    <attr name="17o" format="float" />
+    <attr name="14p">
+        <enum name="2ek" value="0" />
+        <enum name="62" value="1" />
+        <enum name="1if" value="2" />
+        <enum name="18k" value="3" />
+        <enum name="1g1" value="4" />
+        <enum name="24f" value="5" />
+    </attr>
+    <attr name="2jp" format="reference" />
+    <attr name="53" format="reference" />
+    <attr name="fb" format="reference" />
+    <attr name="at" format="reference" />
+    <attr name="5" format="dimension" />
+    <attr name="g9" format="reference" />
+    <attr name="f8" format="color" />
+    <attr name="cs">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="k2" format="reference" />
+    <attr name="dj" format="reference" />
+    <attr name="50" format="reference" />
+    <attr name="2fj" format="dimension" />
+    <attr name="fj" format="integer" />
+    <attr name="256" format="reference" />
+    <attr name="26o" format="reference|color" />
+    <attr name="17q" format="reference" />
+    <attr name="1i5" format="dimension" />
+    <attr name="1ie" format="reference|string" />
+    <attr name="ho" format="reference" />
+    <attr name="11m" format="boolean" />
+    <attr name="19m" format="reference" />
+    <attr name="20l" format="boolean" />
+    <attr name="rp" format="reference" />
+    <attr name="298" format="reference" />
+    <attr name="13d" format="reference" />
+    <attr name="ml" format="reference" />
+    <attr name="1ia" format="dimension" />
+    <attr name="e0" format="float" />
+    <attr name="hc">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="us" format="float" />
+    <attr name="151">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="kf">
+        <enum name="ig" value="0" />
+        <enum name="1be" value="1" />
+        <enum name="d0" value="2" />
+    </attr>
+    <attr name="hf" format="float" />
+    <attr name="1mv" format="dimension" />
+    <attr name="13c">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="dn" format="float" />
+    <attr name="24j">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="20p" format="float" />
+    <attr name="em">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="i6" format="integer" />
+    <attr name="260" format="dimension" />
+    <attr name="10k">
+        <enum name="18m" value="0" />
+        <enum name="1dd" value="1" />
+        <enum name="d0" value="2" />
+        <enum name="2i8" value="3" />
+    </attr>
+    <attr name="i2" format="float" />
+    <attr name="rm" format="dimension" />
+    <attr name="de">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="ai">
+        <enum name="2ek" value="0" />
+        <enum name="kd" value="1" />
+        <enum name="2l0" value="2" />
+        <enum name="4k" value="3" />
+    </attr>
+    <attr name="pt" format="reference" />
+    <attr name="2em" format="string" />
+    <attr name="14n" format="string" />
+    <attr name="106" format="reference" />
+    <attr name="dr">
+        <enum name="j1" value="0" />
+        <enum name="244" value="1" />
+    </attr>
+    <attr name="27c" format="integer">
+        <enum name="1ej" value="-1" />
+    </attr>
+    <attr name="2b7" format="string" />
+    <attr name="2li" format="string" />
+    <attr name="104" format="string" />
+    <attr name="1ds">
+        <enum name="1cc" value="0" />
+        <enum name="29l" value="1" />
+    </attr>
+    <attr name="sp" format="string" />
+    <attr name="26t" format="integer" />
+    <attr name="o8" format="integer" />
+    <attr name="1u" format="dimension" />
+    <attr name="1bj" format="reference" />
+    <attr name="95" format="string" />
+    <attr name="nv" format="integer" />
+    <attr name="1kf" format="dimension" />
+    <attr name="q0">
+        <enum name="118" value="0" />
+        <enum name="93" value="1" />
+    </attr>
+    <attr name="el" format="string" />
+    <attr name="p0" format="integer" />
+    <attr name="1pm" format="string" />
+    <attr name="2go" format="string" />
+    <attr name="19k" format="boolean" />
+    <attr name="lg" format="boolean" />
+    <attr name="2fl" format="dimension" />
+    <attr name="9t" format="boolean" />
+    <attr name="1a2" format="dimension" />
+    <attr name="1n3" format="boolean" />
+    <attr name="2hm" format="reference" />
+    <attr name="66" format="reference" />
+    <attr name="icon" format="reference" />
+    <attr name="27i" format="color" />
+    <attr name="8j">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="1kq" format="boolean" />
+    <attr name="1do" format="reference" />
+    <attr name="25h" format="reference" />
+    <attr name="st" format="float" />
+    <attr name="15h">
+        <enum name="2ek" value="0" />
+        <enum name="qq" value="1" />
+        <enum name="i1" value="2" />
+    </attr>
+    <attr name="1c" format="reference" />
+    <attr name="vf" format="float" />
+    <attr name="1lm" format="float" />
+    <attr name="2l9" format="float" />
+    <attr name="1mg" format="float" />
+    <attr name="rv" format="reference" />
+    <attr name="2hj" format="string" />
+    <attr name="1ha" format="boolean" />
+    <attr name="3m" format="dimension" />
+    <attr name="2kl">
+        <enum name="18k" value="0" />
+        <enum name="1if" value="1" />
+        <enum name="1k0" value="2" />
+        <enum name="12e" value="3" />
+    </attr>
+    <attr name="32" format="float" />
+    <attr name="5d" format="dimension" />
+    <attr name="1h0" format="reference" />
+    <attr name="l5" format="reference" />
+    <attr name="1es">
+        <enum name="11j" value="0" />
+        <enum name="23f" value="1" />
+        <enum name="r" value="2" />
+    </attr>
+    <attr name="2kd" format="string" />
+    <attr name="14m" format="boolean" />
+    <attr name="20r" format="boolean" />
+    <attr name="141" format="integer" />
+    <attr name="2v" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="4a" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="9e" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="1js" format="integer" />
+    <attr name="128" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="2kq" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="9n" format="reference" />
+    <attr name="2cj" format="float" />
+    <attr name="193" format="dimension" />
+    <attr name="2b9" format="string" />
+    <attr name="18i" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="1k" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="41" format="dimension" />
+    <attr name="1e2" format="dimension" />
+    <attr name="1tl" format="float" />
+    <attr name="dc" format="string|dimension">
+        <enum name="ef" value="-1" />
+        <enum name="136" value="-2" />
+        <enum name="fo" value="-3" />
+        <enum name="c6" value="-4" />
+    </attr>
+    <attr name="2jn">
+        <enum name="1sr" value="0" />
+        <enum name="jl" value="1" />
+        <enum name="mo" value="2" />
+    </attr>
+    <attr name="2il" format="dimension">
+        <enum name="jl" value="-2" />
+    </attr>
+    <attr name="ur" format="dimension">
+        <enum name="jl" value="-2" />
+    </attr>
+    <attr name="22d" format="float" />
+    <attr name="2gc" format="float" />
+    <attr name="bb">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="10c" format="float" />
+    <attr name="10h" format="integer" />
+    <attr name="8g" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="1t9" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="7u" format="integer" />
+    <attr name="2jm" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="ku" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="u5" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="219" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="7" format="string" />
+    <attr name="1jq" format="integer" />
+    <attr name="mb" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="1ge" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="2fa" format="float" />
+    <attr name="ik">
+        <enum name="1sr" value="0" />
+        <enum name="h4" value="1" />
+        <enum name="s1" value="2" />
+    </attr>
+    <attr name="1u4" format="float" />
+    <attr name="17n" format="string|dimension">
+        <enum name="ef" value="-1" />
+        <enum name="136" value="-2" />
+        <enum name="fo" value="-3" />
+        <enum name="c6" value="-4" />
+    </attr>
+    <attr name="2lk">
+        <enum name="1sr" value="0" />
+        <enum name="jl" value="1" />
+        <enum name="mo" value="2" />
+    </attr>
+    <attr name="2je" format="dimension">
+        <enum name="jl" value="-2" />
+    </attr>
+    <attr name="8k" format="dimension">
+        <enum name="jl" value="-2" />
+    </attr>
+    <attr name="2im" format="float" />
+    <attr name="215" format="dimension" />
+    <attr name="17i" format="dimension" />
+    <attr name="ks" format="dimension" />
+    <attr name="1tk" format="dimension" />
+    <attr name="vd" format="dimension" />
+    <attr name="es" format="dimension" />
+    <attr name="1rd" format="dimension" />
+    <attr name="lk" format="dimension" />
+    <attr name="1pb" format="dimension" />
+    <attr name="19e" format="dimension" />
+    <attr name="2ct">
+        <flag name="2ek" value="0x00000000" />
+        <flag name="1bh" value="0x00000000" />
+        <flag name="9o" value="0x00000101" />
+        <flag name="23t" value="0x00000001" />
+        <flag name="1m2" value="0x00000002" />
+        <flag name="1f5" value="0x00000004" />
+        <flag name="29t" value="0x00000008" />
+        <flag name="12j" value="0x00000010" />
+        <flag name="2e8" value="0x00000020" />
+        <flag name="o3" value="0x00000040" />
+        <flag name="jn" value="0x00000080" />
+        <flag name="22f" value="0x00000100" />
+        <flag name="1v2" value="0x00000200" />
+        <flag name="2cd" value="0x00000400" />
+    </attr>
+    <attr name="l3">
+        <enum name="161" value="0" />
+        <enum name="ra" value="1" />
+        <enum name="8q" value="2" />
+        <enum name="266" value="3" />
+    </attr>
+    <attr name="1lr" format="reference" />
+    <attr name="1th" format="dimension" />
+    <attr name="2ea" format="reference" />
+    <attr name="18g" format="reference" />
+    <attr name="26n" format="reference" />
+    <attr name="252" format="reference" />
+    <attr name="1u0" format="reference" />
+    <attr name="2d8" format="reference" />
+    <attr name="1va" format="reference" />
+    <attr name="ta" format="reference" />
+    <attr name="1gn" format="dimension" />
+    <attr name="la" format="dimension" />
+    <attr name="10l" format="dimension" />
+    <attr name="238" format="dimension" />
+    <attr name="48" format="dimension" />
+    <attr name="35" format="dimension" />
+    <attr name="188" format="dimension" />
+    <attr name="40" format="reference" />
+    <attr name="1mu" format="string" />
+    <attr name="kn" format="float" />
+    <attr name="d8" format="dimension" />
+    <attr name="13b" format="dimension" />
+    <attr name="eq" format="float" />
+    <attr name="181" format="dimension" />
+    <attr name="1q4" format="boolean" />
+    <attr name="16e" format="reference" />
+    <attr name="vs" format="string" />
+    <attr name="2aj" format="dimension" />
+    <attr name="bu" format="dimension" />
+    <attr name="bd" format="color" />
+    <attr name="1hk" format="string" />
+    <attr name="rr" format="color" />
+    <attr name="61" format="color" />
+    <attr name="1gi" format="boolean" />
+    <attr name="vj" format="boolean" />
+    <attr name="d5" format="dimension" />
+    <attr name="240" format="dimension" />
+    <attr name="1he" format="dimension" />
+    <attr name="6b" format="reference" />
+    <attr name="1e5" format="dimension" />
+    <attr name="5s" format="dimension" />
+    <attr name="1br" format="float" />
+    <attr name="ln" format="float" />
+    <attr name="mv" format="integer" />
+    <attr name="12o" format="reference" />
+    <attr name="1vs" format="reference" />
+    <attr name="19b" format="dimension" />
+    <attr name="1rg" format="dimension" />
+    <attr name="2kt" format="reference" />
+    <attr name="1ru">
+        <enum name="q3" value="0" />
+        <enum name="un" value="1" />
+        <enum name="2l6" value="2" />
+    </attr>
+    <attr name="27d">
+        <enum name="97" value="0" />
+        <enum name="1j1" value="1" />
+        <enum name="2ln" value="2" />
+        <enum name="9" value="3" />
+    </attr>
+    <attr name="eh" format="float" />
+    <attr name="2ie" format="integer" />
+    <attr name="16h">
+        <enum name="t4" value="-1" />
+        <enum name="k7" value="0" />
+        <enum name="29i" value="1" />
+        <enum name="217" value="2" />
+        <enum name="26g" value="3" />
+    </attr>
+    <attr name="1ks" format="integer" />
+    <attr name="25d" format="boolean" />
+    <attr name="2g5" format="dimension" />
+    <attr name="1uo" format="dimension" />
+    <attr name="ei" format="reference" />
+    <attr name="pk" format="reference|string">
+        <enum name="21t" value="0" />
+        <enum name="1cb" value="1" />
+        <enum name="112" value="2" />
+        <enum name="1or" value="3" />
+        <enum name="1eb" value="4" />
+        <enum name="a9" value="5" />
+        <enum name="2d7" value="6" />
+    </attr>
+    <attr name="1o" format="float" />
+    <attr name="1qj" format="float" />
+    <attr name="8t" format="float" />
+    <attr name="25l" format="reference|string" />
+    <attr name="nj" format="boolean" />
+    <attr name="1qf" format="reference" />
+    <attr name="10q" format="boolean" />
+    <attr name="1m9" format="reference" />
+    <attr name="1sp" format="string" />
+    <attr name="1lv" format="reference" />
+    <attr name="2fb">
+        <enum name="1cc" value="0" />
+        <enum name="15k" value="1" />
+        <enum name="tabMode" value="2" />
+    </attr>
+    <attr name="2i7">
+        <flag name="2ek" value="0x00000000" />
+        <flag name="15i" value="0x00000001" />
+        <flag name="2lg" value="0x00000002" />
+        <flag name="6d" value="0x00000004" />
+    </attr>
+    <attr name="12h" format="reference" />
+    <attr name="2j9">
+        <flag name="101" value="0x00010000" />
+        <flag name="ls" value="0x00001000" />
+        <flag name="1kv" value="0x00000002" />
+        <flag name="110" value="0x00000001" />
+        <flag name="n" value="0x00000004" />
+        <flag name="1la" value="0x00000008" />
+    </attr>
+    <attr name="u0" format="string" />
+    <attr name="126" format="boolean" />
+    <attr name="si" format="string" />
+    <attr name="2cq" format="string" />
+    <attr name="p6" format="boolean" />
+    <attr name="he">
+        <enum name="2kh" value="1" />
+        <enum name="od" value="2" />
+        <enum name="15" value="3" />
+        <enum name="1e0" value="4" />
+        <enum name="n5" value="5" />
+    </attr>
+    <attr name="1gu">
+        <enum name="2gv" value="0" />
+        <enum name="3d" value="1" />
+        <enum name="28u" value="2" />
+        <enum name="1vj" value="3" />
+        <enum name="sb" value="4" />
+        <enum name="1u6" value="5" />
+        <enum name="l0" value="6" />
+        <enum name="1os" value="7" />
+    </attr>
+    <attr name="2d" format="boolean" />
+    <attr name="1l4" format="boolean" />
+    <attr name="ci" format="dimension" />
+    <attr name="1km" format="dimension" />
+    <attr name="vl" format="dimension" />
+    <attr name="2b3" format="dimension" />
+    <attr name="1ln" format="reference" />
+    <attr name="1dm" format="reference" />
+    <attr name="2ku" format="dimension" />
+    <attr name="2ia">
+        <enum name="2ek" value="0" />
+        <enum name="6o" value="1" />
+        <enum name="91" value="2" />
+        <enum name="aa" value="3" />
+        <enum name="ka" value="4" />
+        <enum name="164" value="5" />
+    </attr>
+    <attr name="1av" format="float" />
+    <attr name="2ah" format="float" />
+    <attr name="19g" format="float" />
+    <attr name="gj" format="float" />
+    <attr name="rs" format="float" />
+    <attr name="m7" format="float" />
+    <attr name="1ps" format="reference">
+        <enum name="24e" value="0" />
+    </attr>
+    <attr name="3u">
+        <enum name="1v5" value="0" />
+        <enum name="22t" value="4" />
+        <enum name="1bk" value="8" />
+    </attr>
+    <attr name="1ii" format="reference" />
+    <attr name="2k3" format="reference" />
+    <attr name="tl" format="reference" />
+    <attr name="2du" format="reference" />
+    <attr name="122" format="boolean" />
+    <attr name="1n" format="dimension" />
+    <attr name="1te" format="reference" />
+    <attr name="19s" format="reference|string">
+        <enum name="21t" value="0" />
+        <enum name="1cb" value="1" />
+        <enum name="112" value="2" />
+        <enum name="1or" value="3" />
+        <enum name="1eb" value="4" />
+        <enum name="a9" value="5" />
+    </attr>
+    <attr name="1l0" format="float" />
+    <attr name="12q" format="integer" />
+    <attr name="1vh" format="reference" />
+    <attr name="27j" format="string" />
+    <attr name="1g5" format="reference" />
+    <attr name="s7" format="reference" />
+    <attr name="jh" format="reference" />
+    <attr name="24m" format="reference" />
+    <attr name="pp" format="reference" />
+    <attr name="10b" format="boolean" />
+    <attr name="23o" format="boolean" />
+    <attr name="1is" format="reference" />
+    <attr name="89" format="reference" />
+    <attr name="hq" format="reference" />
+    <attr name="2d5" format="dimension" />
+    <attr name="1tf" format="dimension" />
+    <attr name="qu" format="dimension" />
+    <attr name="7f" format="dimension" />
+    <attr name="jr" format="boolean" />
+    <attr name="2el" format="reference" />
+    <attr name="1at" format="dimension" />
+    <attr name="1h5" format="float" />
+    <attr name="2k8" format="float" />
+    <attr name="11q" format="dimension" />
+    <attr name="1d3" format="reference|string" />
+    <attr name="1r5" format="reference" />
+    <attr name="1uc" format="reference" />
+    <attr name="vn" format="reference" />
+    <attr name="2ig" format="reference" />
+    <attr name="15j" format="reference" />
+    <attr name="1l3" format="reference" />
+    <attr name="1gc" format="reference" />
+    <attr name="17k" format="boolean" />
+    <attr name="124">
+        <flag name="10o" value="0x00000000" />
+        <flag name="sr" value="0x00000001" />
+        <flag name="22" value="0x00000002" />
+        <flag name="17s" value="0x00000004" />
+        <flag name="2lr" value="0x00000008" />
+    </attr>
+    <attr name="2bc">
+        <flag name="2ek" value="0x00000000" />
+        <flag name="20m" value="0x00000001" />
+        <flag name="o2" value="0x00000002" />
+        <flag name="1be" value="0x00000004" />
+    </attr>
+    <attr name="4p" format="boolean" />
+    <attr name="1b9" format="boolean" />
+    <attr name="2fd" format="boolean" />
+    <attr name="1m7" format="reference" />
+    <attr name="2k6" format="float" />
+    <attr name="er" format="integer" />
+    <attr name="1ad" format="boolean" />
+    <attr name="1p9" format="reference" />
+    <attr name="14a" format="reference" />
+    <attr name="1ri" format="boolean" />
+    <attr name="1ba">
+        <flag name="a9" value="0x00000000" />
+        <flag name="fu" value="0x00000001" />
+        <flag name="mc" value="0x00000002" />
+        <flag name="1pn" value="0x00000003" />
+    </attr>
+    <attr name="18u" format="float" />
+    <attr name="11l" format="float" />
+    <attr name="e4" format="float" />
+    <attr name="i9" format="float" />
+    <attr name="of" format="reference" />
+    <attr name="1d6" format="boolean" />
+    <attr name="24l" format="float" />
+    <attr name="4v" format="string" />
+    <attr name="1a4" format="boolean" />
+    <attr name="2gk" format="reference" />
+    <attr name="c" format="reference" />
+    <attr name="30" format="string" />
+    <attr name="4h" format="reference" />
+    <attr name="n1" format="color" />
+    <attr name="1c6" format="reference" />
+    <attr name="1qn" format="reference" />
+    <attr name="et" format="reference|string" />
+    <attr name="8o" format="dimension" />
+    <attr name="14k" format="dimension" />
+    <attr name="fh" format="reference" />
+    <attr name="2i0" format="reference" />
+    <attr name="1f9" format="reference" />
+    <attr name="v7" format="dimension" />
+    <attr name="2kc" format="dimension" />
+    <attr name="bm" format="boolean" />
+    <attr name="1n5">
+        <enum name="2bl" value="0" />
+        <enum name="d0" value="1" />
+        <enum name="ig" value="2" />
+    </attr>
+    <attr name="163" format="color" />
+    <attr name="1sf">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="15d" format="reference" />
+    <attr name="21u" format="integer" />
+    <attr name="1oq" format="color" />
+    <attr name="j5" format="boolean" />
+    <attr name="1pc">
+        <enum name="1dd" value="0" />
+        <enum name="d0" value="1" />
+        <enum name="18m" value="2" />
+        <enum name="ng" value="3" />
+    </attr>
+    <attr name="j4" format="dimension" />
+    <attr name="2gh" format="dimension" />
+    <attr name="dh" format="dimension" />
+    <attr name="16l" format="boolean" />
+    <attr name="1dg" format="dimension" />
+    <attr name="22k" format="dimension" />
+    <attr name="29e">
+        <enum name="1vn" value="0" />
+        <enum name="24g" value="1" />
+        <enum name="t4" value="2" />
+    </attr>
+    <attr name="2fg" format="dimension" />
+    <attr name="vc" format="dimension" />
+    <attr name="25e" format="dimension" />
+    <attr name="4r" format="dimension" />
+    <attr name="17c" format="dimension" />
+    <attr name="2hq" format="color" />
+    <attr name="26r" format="dimension" />
+    <attr name="nt" format="boolean" />
+    <attr name="47" format="color" />
+    <attr name="12s" format="reference" />
+    <attr name="1u3" format="boolean" />
+    <attr name="mf" format="color" />
+    <attr name="1pj" format="boolean" />
+    <attr name="2as" format="reference" />
+    <attr name="4s" format="color" />
+    <attr name="iq" format="float" />
+    <attr name="2bk">
+        <enum name="layout" value="0" />
+        <enum name="o4" value="1" />
+        <enum name="lu" value="2" />
+        <enum name="jj" value="3" />
+    </attr>
+    <attr name="e2" format="reference|boolean" />
+    <attr name="74" format="reference" />
+    <attr name="0" format="reference" />
+    <attr name="nh" format="reference" />
+    <attr name="1ho" format="reference" />
+    <attr name="277" format="reference" />
+    <attr name="2ij" format="reference" />
+    <attr name="1q5" format="reference" />
+    <attr name="145" format="reference" />
+    <attr name="191" format="reference" />
+    <attr name="261" format="float" />
+    <attr name="ch" format="float" />
+    <attr name="2h7" format="float" />
+    <attr name="dt" format="float" />
+    <attr name="25" format="reference|color" />
+    <attr name="1v6" format="reference|color" />
+    <attr name="fi" format="color" />
+    <attr name="270" format="string" />
+    <attr name="22r" format="color" />
+    <attr name="2ak" format="dimension" />
+    <attr name="1oc" format="float" />
+    <attr name="2ih" format="float" />
+    <attr name="159" format="integer" />
+    <attr name="20a">
+        <enum name="2ek" value="0" />
+        <enum name="1fe" value="1" />
+    </attr>
+    <attr name="1np" format="dimension" />
+    <attr name="79" format="dimension" />
+    <attr name="1s8" format="reference" />
+    <attr name="ns" format="dimension" />
+    <attr name="d7" format="dimension" />
+    <attr name="2hd" format="color" />
+    <attr name="1bq">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="1kr" format="reference" />
+    <attr name="2h3" format="color" />
+    <attr name="11s">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="2g9" format="color" />
+    <attr name="18f">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="20n" format="string" />
+    <attr name="17e" format="dimension" />
+    <attr name="v8" format="dimension" />
+    <attr name="1d9" format="dimension" />
+    <attr name="1q1" format="dimension" />
+    <attr name="2aq" format="dimension" />
+    <attr name="2ld" format="dimension" />
+    <attr name="103" format="reference" />
+    <attr name="rn" format="color" />
+    <attr name="hb" format="reference" />
+    <attr name="2km" format="reference" />
+    <attr name="lc" format="reference" />
+    <attr name="1h8" format="reference|color" />
+    <attr name="e6" format="reference" />
+    <attr name="1qo" format="string" />
+    <attr name="1tt" format="reference" />
+    <attr name="132">
+        <enum name="18m" value="0" />
+        <enum name="qt" value="1" />
+        <enum name="22o" value="2" />
+        <enum name="1dd" value="3" />
+        <enum name="o2" value="4" />
+        <enum name="ig" value="5" />
+        <enum name="1be" value="6" />
+    </attr>
+    <attr name="3i" format="reference" />
+    <attr name="2h2" format="reference" />
+    <attr name="2g3" format="color" />
+    <attr name="1df">
+        <enum name="u9" value="3" />
+        <enum name="dl" value="5" />
+        <enum name="1jc" value="9" />
+        <enum name="oo" value="14" />
+        <enum name="2am" value="15" />
+        <enum name="o6" value="16" />
+    </attr>
+    <attr name="226" format="reference" />
+    <attr name="13f" format="boolean" />
+    <attr name="r0" format="string">
+        <enum name="9o" value="0" />
+        <enum name="2jl" value="1" />
+        <enum name="sb" value="2" />
+        <enum name="1or" value="3" />
+    </attr>
+    <attr name="2bt">
+        <flag name="2ek" value="0x00000000" />
+        <flag name="71" value="0x00000001" />
+        <flag name="1l9" value="0x00000002" />
+        <flag name="25p" value="0x00000004" />
+    </attr>
+    <attr name="37" format="float" />
+    <attr name="192" format="reference" />
+    <attr name="1f3" format="reference" />
+    <attr name="2p" format="float" />
+    <attr name="14c" format="integer" />
+    <attr name="13v" format="integer" />
+    <attr name="13s" format="string" />
+    <attr name="27v">
+        <enum name="currentState" value="0" />
+        <enum name="1b1" value="1" />
+        <enum name="1h4" value="2" />
+    </attr>
+    <attr name="1nn" format="reference" />
+    <attr name="1vo" format="reference" />
+    <attr name="1f" format="reference" />
+    <attr name="1ic">
+        <enum name="1cc" value="0" />
+        <enum name="1oo" value="1" />
+    </attr>
+    <attr name="2a9" format="reference" />
+    <attr name="pf" format="float" />
+    <attr name="h2" format="integer" />
+    <attr name="kg" format="float|dimension" />
+    <attr name="2a" format="float" />
+    <attr name="2ka" format="float" />
+    <attr name="2kj" format="string">
+        <enum name="2dc" value="0" />
+        <enum name="1r7" value="1" />
+        <enum name="2jo" value="2" />
+        <enum name="ic" value="3" />
+        <enum name="69" value="4" />
+        <enum name="1pu" value="5" />
+        <enum name="1eb" value="6" />
+    </attr>
+    <attr name="r3">
+        <enum name="2d0" value="0" />
+        <enum name="62" value="1" />
+    </attr>
+    <attr name="2ic" format="boolean" />
+    <attr name="ne" format="boolean" />
+    <attr name="u" format="boolean" />
+    <attr name="1on" format="dimension|fraction" />
+    <attr name="1s0" format="dimension|fraction" />
+    <attr name="1im" format="dimension|fraction" />
+    <attr name="c1" format="dimension|fraction" />
+    <attr name="13n" format="dimension|fraction" />
+    <attr name="1eh" format="dimension|fraction" />
+    <attr name="1st" format="boolean" />
+</resources>

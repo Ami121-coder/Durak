@@ -1,0 +1,8 @@
+package io.appmetrica.analytics.impl;
+
+/* loaded from: classes4.dex */
+public interface Y6 {
+    String a();
+
+    String b();
+}

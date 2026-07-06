@@ -1,0 +1,26 @@
+package androidx.viewpager2.widget;
+
+import androidx.recyclerview.widget.RecyclerView;
+
+/* loaded from: classes.dex */
+final class c {
+    private final ViewPager2 a;
+
+    /* renamed from: b, reason: collision with root package name */
+    private final e f8442b;
+
+    /* renamed from: c, reason: collision with root package name */
+    private final RecyclerView f8443c;
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public c(ViewPager2 viewPager2, e eVar, RecyclerView recyclerView) {
+        this.a = viewPager2;
+        this.f8442b = eVar;
+        this.f8443c = recyclerView;
+    }
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public boolean a() {
+        return this.f8442b.g();
+    }
+}

@@ -1,0 +1,29 @@
+version: 2.10.0
+apkFileName: config.mdpi-103.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 103
+  versionName: null
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+doNotCompress:
+- resources.arsc
+- res/drawable-anydpi/1ca.xml
+- res/drawable-anydpi/2g2.xml
+- res/drawable-anydpi/2i9.xml
+- res/drawable-anydpi/24k.xml
+- res/drawable-anydpi/1lg.xml
+- res/drawable-anydpi/1di.xml
+- res/drawable-anydpi/1qu.xml
+- res/drawable-anydpi/19p.xml
+- png
+- webp

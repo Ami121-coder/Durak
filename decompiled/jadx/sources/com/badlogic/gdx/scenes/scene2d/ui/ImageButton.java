@@ -1,0 +1,195 @@
+package com.badlogic.gdx.scenes.scene2d.ui;
+
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.utils.Null;
+import com.badlogic.gdx.utils.Scaling;
+import com.google.android.play.core.common.Application;
+
+/* loaded from: classes.dex */
+public class ImageButton extends Button {
+    private final Image image;
+    private ImageButtonStyle style;
+
+    /* loaded from: classes.dex */
+    public static class ImageButtonStyle extends Button.ButtonStyle {
+
+        @Null
+        public Drawable imageChecked;
+
+        @Null
+        public Drawable imageCheckedDown;
+
+        @Null
+        public Drawable imageCheckedOver;
+
+        @Null
+        public Drawable imageDisabled;
+
+        @Null
+        public Drawable imageDown;
+
+        @Null
+        public Drawable imageOver;
+
+        @Null
+        public Drawable imageUp;
+
+        public ImageButtonStyle() {
+        }
+
+        public ImageButtonStyle(Button.ButtonStyle buttonStyle) {
+            super(buttonStyle);
+        }
+
+        public ImageButtonStyle(ImageButtonStyle imageButtonStyle) {
+            super(imageButtonStyle);
+            this.imageUp = imageButtonStyle.imageUp;
+            this.imageDown = imageButtonStyle.imageDown;
+            this.imageOver = imageButtonStyle.imageOver;
+            this.imageDisabled = imageButtonStyle.imageDisabled;
+            this.imageChecked = imageButtonStyle.imageChecked;
+            this.imageCheckedDown = imageButtonStyle.imageCheckedDown;
+            this.imageCheckedOver = imageButtonStyle.imageCheckedOver;
+        }
+
+        public ImageButtonStyle(@Null Drawable drawable, @Null Drawable drawable2, @Null Drawable drawable3, @Null Drawable drawable4, @Null Drawable drawable5, @Null Drawable drawable6) {
+            super(drawable, drawable2, drawable3);
+            this.imageUp = drawable4;
+            this.imageDown = drawable5;
+            this.imageChecked = drawable6;
+        }
+    }
+
+    public ImageButton(ImageButtonStyle imageButtonStyle) {
+        super(imageButtonStyle);
+        Image newImage = newImage();
+        this.image = newImage;
+        add((ImageButton) newImage);
+        setStyle(imageButtonStyle);
+        setSize(getPrefWidth(), getPrefHeight());
+    }
+
+    public ImageButton(Skin skin) {
+        this((ImageButtonStyle) skin.get(ImageButtonStyle.class));
+        setSkin(skin);
+    }
+
+    public ImageButton(Skin skin, String str) {
+        this((ImageButtonStyle) skin.get(str, ImageButtonStyle.class));
+        setSkin(skin);
+    }
+
+    public ImageButton(@Null Drawable drawable) {
+        this(new ImageButtonStyle(null, null, null, drawable, null, null));
+    }
+
+    public ImageButton(@Null Drawable drawable, @Null Drawable drawable2) {
+        this(new ImageButtonStyle(null, null, null, drawable, drawable2, null));
+    }
+
+    public ImageButton(@Null Drawable drawable, @Null Drawable drawable2, @Null Drawable drawable3) {
+        this(new ImageButtonStyle(null, null, null, drawable, drawable2, drawable3));
+    }
+
+    @Override // com.badlogic.gdx.scenes.scene2d.ui.Button, com.badlogic.gdx.scenes.scene2d.ui.Table, com.badlogic.gdx.scenes.scene2d.ui.WidgetGroup, com.badlogic.gdx.scenes.scene2d.Group, com.badlogic.gdx.scenes.scene2d.Actor
+    public void draw(Batch batch, float f4) {
+        updateImage();
+        super.draw(batch, f4);
+    }
+
+    public Image getImage() {
+        return this.image;
+    }
+
+    public Cell getImageCell() {
+        return getCell(this.image);
+    }
+
+    @Null
+    protected Drawable getImageDrawable() {
+        Drawable drawable;
+        Drawable drawable2;
+        Drawable drawable3;
+        if (isDisabled() && (drawable3 = this.style.imageDisabled) != null) {
+            return drawable3;
+        }
+        if (isPressed()) {
+            if (isChecked() && (drawable2 = this.style.imageCheckedDown) != null) {
+                return drawable2;
+            }
+            Drawable drawable4 = this.style.imageDown;
+            if (drawable4 != null) {
+                return drawable4;
+            }
+        }
+        if (isOver()) {
+            if (isChecked()) {
+                Drawable drawable5 = this.style.imageCheckedOver;
+                if (drawable5 != null) {
+                    return drawable5;
+                }
+            } else {
+                Drawable drawable6 = this.style.imageOver;
+                if (drawable6 != null) {
+                    return drawable6;
+                }
+            }
+        }
+        if (isChecked()) {
+            Drawable drawable7 = this.style.imageChecked;
+            if (drawable7 != null) {
+                return drawable7;
+            }
+            if (isOver() && (drawable = this.style.imageOver) != null) {
+                return drawable;
+            }
+        }
+        return this.style.imageUp;
+    }
+
+    @Override // com.badlogic.gdx.scenes.scene2d.ui.Button
+    public ImageButtonStyle getStyle() {
+        return this.style;
+    }
+
+    protected Image newImage() {
+        return new Image((Drawable) null, Scaling.fit);
+    }
+
+    @Override // com.badlogic.gdx.scenes.scene2d.ui.Button
+    public void setStyle(Button.ButtonStyle buttonStyle) {
+        if (!(buttonStyle instanceof ImageButtonStyle)) {
+            throw new IllegalArgumentException(Application.s("ఋ"));
+        }
+        this.style = (ImageButtonStyle) buttonStyle;
+        super.setStyle(buttonStyle);
+        if (this.image != null) {
+            updateImage();
+        }
+    }
+
+    @Override // com.badlogic.gdx.scenes.scene2d.Group, com.badlogic.gdx.scenes.scene2d.Actor
+    public String toString() {
+        String name = getName();
+        if (name != null) {
+            return name;
+        }
+        String name2 = getClass().getName();
+        int lastIndexOf = name2.lastIndexOf(46);
+        if (lastIndexOf != -1) {
+            name2 = name2.substring(lastIndexOf + 1);
+        }
+        StringBuilder sb = new StringBuilder();
+        sb.append(name2.indexOf(36) != -1 ? Application.s("ఌ") : "");
+        sb.append(name2);
+        sb.append(Application.s("\u0c0d"));
+        sb.append(this.image.getDrawable());
+        return sb.toString();
+    }
+
+    protected void updateImage() {
+        this.image.setDrawable(getImageDrawable());
+    }
+}

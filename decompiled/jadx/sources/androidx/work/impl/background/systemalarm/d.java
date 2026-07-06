@@ -1,0 +1,171 @@
+package androidx.work.impl.background.systemalarm;
+
+import a4.n;
+import a4.r;
+import android.content.Context;
+import android.content.Intent;
+import android.os.PowerManager;
+import androidx.work.impl.background.systemalarm.e;
+import androidx.work.k;
+import java.util.Collections;
+import java.util.List;
+import z3.p;
+
+/* loaded from: classes.dex */
+public class d implements v3.c, s3.b, r.b {
+
+    /* renamed from: k, reason: collision with root package name */
+    private static final String f8573k = k.f("DelayMetCommandHandler");
+
+    /* renamed from: b, reason: collision with root package name */
+    private final Context f8574b;
+
+    /* renamed from: c, reason: collision with root package name */
+    private final int f8575c;
+
+    /* renamed from: d, reason: collision with root package name */
+    private final String f8576d;
+
+    /* renamed from: e, reason: collision with root package name */
+    private final e f8577e;
+
+    /* renamed from: f, reason: collision with root package name */
+    private final v3.d f8578f;
+
+    /* renamed from: i, reason: collision with root package name */
+    private PowerManager.WakeLock f8581i;
+
+    /* renamed from: j, reason: collision with root package name */
+    private boolean f8582j = false;
+
+    /* renamed from: h, reason: collision with root package name */
+    private int f8580h = 0;
+
+    /* renamed from: g, reason: collision with root package name */
+    private final Object f8579g = new Object();
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public d(Context context, int i4, String str, e eVar) {
+        this.f8574b = context;
+        this.f8575c = i4;
+        this.f8577e = eVar;
+        this.f8576d = str;
+        this.f8578f = new v3.d(context, eVar.f(), this);
+    }
+
+    private void c() {
+        synchronized (this.f8579g) {
+            try {
+                this.f8578f.e();
+                this.f8577e.h().c(this.f8576d);
+                PowerManager.WakeLock wakeLock = this.f8581i;
+                if (wakeLock != null && wakeLock.isHeld()) {
+                    k.c().a(f8573k, String.format("Releasing wakelock %s for WorkSpec %s", this.f8581i, this.f8576d), new Throwable[0]);
+                    this.f8581i.release();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    private void g() {
+        synchronized (this.f8579g) {
+            try {
+                if (this.f8580h < 2) {
+                    this.f8580h = 2;
+                    k c2 = k.c();
+                    String str = f8573k;
+                    c2.a(str, String.format("Stopping work for WorkSpec %s", this.f8576d), new Throwable[0]);
+                    Intent f4 = b.f(this.f8574b, this.f8576d);
+                    e eVar = this.f8577e;
+                    eVar.k(new e.b(eVar, f4, this.f8575c));
+                    if (this.f8577e.d().g(this.f8576d)) {
+                        k.c().a(str, String.format("WorkSpec %s needs to be rescheduled", this.f8576d), new Throwable[0]);
+                        Intent d3 = b.d(this.f8574b, this.f8576d);
+                        e eVar2 = this.f8577e;
+                        eVar2.k(new e.b(eVar2, d3, this.f8575c));
+                    } else {
+                        k.c().a(str, String.format("Processor does not have WorkSpec %s. No need to reschedule ", this.f8576d), new Throwable[0]);
+                    }
+                } else {
+                    k.c().a(f8573k, String.format("Already stopped work for %s", this.f8576d), new Throwable[0]);
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // a4.r.b
+    public void a(String str) {
+        k.c().a(f8573k, String.format("Exceeded time limits on execution for %s", str), new Throwable[0]);
+        g();
+    }
+
+    @Override // v3.c
+    public void b(List list) {
+        g();
+    }
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public void d() {
+        this.f8581i = n.b(this.f8574b, String.format("%s (%s)", this.f8576d, Integer.valueOf(this.f8575c)));
+        k c2 = k.c();
+        String str = f8573k;
+        c2.a(str, String.format("Acquiring wakelock %s for WorkSpec %s", this.f8581i, this.f8576d), new Throwable[0]);
+        this.f8581i.acquire();
+        p g4 = this.f8577e.g().o().B().g(this.f8576d);
+        if (g4 == null) {
+            g();
+            return;
+        }
+        boolean b2 = g4.b();
+        this.f8582j = b2;
+        if (b2) {
+            this.f8578f.d(Collections.singletonList(g4));
+        } else {
+            k.c().a(str, String.format("No constraints for %s", this.f8576d), new Throwable[0]);
+            f(Collections.singletonList(this.f8576d));
+        }
+    }
+
+    @Override // s3.b
+    public void e(String str, boolean z4) {
+        k.c().a(f8573k, String.format("onExecuted %s, %s", str, Boolean.valueOf(z4)), new Throwable[0]);
+        c();
+        if (z4) {
+            Intent d3 = b.d(this.f8574b, this.f8576d);
+            e eVar = this.f8577e;
+            eVar.k(new e.b(eVar, d3, this.f8575c));
+        }
+        if (this.f8582j) {
+            Intent a = b.a(this.f8574b);
+            e eVar2 = this.f8577e;
+            eVar2.k(new e.b(eVar2, a, this.f8575c));
+        }
+    }
+
+    @Override // v3.c
+    public void f(List list) {
+        if (list.contains(this.f8576d)) {
+            synchronized (this.f8579g) {
+                try {
+                    if (this.f8580h == 0) {
+                        this.f8580h = 1;
+                        k.c().a(f8573k, String.format("onAllConstraintsMet for %s", this.f8576d), new Throwable[0]);
+                        if (this.f8577e.d().j(this.f8576d)) {
+                            this.f8577e.h().b(this.f8576d, 600000L, this);
+                        } else {
+                            c();
+                        }
+                    } else {
+                        k.c().a(f8573k, String.format("Already started work for %s", this.f8576d), new Throwable[0]);
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+    }
+}

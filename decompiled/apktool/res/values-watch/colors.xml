@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="2c1">#90000000</color>
+    <color name="20d">#90000000</color>
+    <color name="sg">#de000000</color>
+    <color name="1d7">@android:color/white</color>
+    <color name="1h9">#deffffff</color>
+    <color name="1gv">@android:color/black</color>
+    <color name="2fs">#deffffff</color>
+</resources>

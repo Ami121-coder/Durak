@@ -1,0 +1,35 @@
+.class public final Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;
+.super Lio/appmetrica/analytics/logger/common/BaseImportantLogger;
+.source "SourceFile"
+
+
+# static fields
+.field public static final INSTANCE:Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;-><init>()V
+
+    sput-object v0, Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;->INSTANCE:Lio/appmetrica/analytics/logger/appmetrica/internal/ImportantLogger;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 1
+
+    const-string v0, "\ufe74"
+
+    invoke-static {v0}, Lcom/google/android/play/core/common/Application;->s(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lio/appmetrica/analytics/logger/common/BaseImportantLogger;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

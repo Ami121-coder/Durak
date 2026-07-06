@@ -1,0 +1,23 @@
+package io.appmetrica.analytics.reporterextension.internal;
+
+import com.google.android.play.core.common.Application;
+import io.appmetrica.analytics.modulesapi.internal.client.ClientContext;
+import io.appmetrica.analytics.modulesapi.internal.client.ModuleClientEntryPoint;
+
+/* loaded from: classes4.dex */
+public final class ReporterExtensionClientModuleEntryPoint extends ModuleClientEntryPoint<Object> {
+    private final String a = Application.s("ｮ");
+
+    @Override // io.appmetrica.analytics.modulesapi.internal.client.ModuleClientEntryPoint
+    public String getIdentifier() {
+        return this.a;
+    }
+
+    @Override // io.appmetrica.analytics.modulesapi.internal.client.ModuleClientEntryPoint
+    public void initClientSide(ClientContext clientContext) {
+        super.initClientSide(clientContext);
+        if (clientContext.getProcessDetector().isMainProcess()) {
+            clientContext.getClientActivator().activate(clientContext.getContext());
+        }
+    }
+}

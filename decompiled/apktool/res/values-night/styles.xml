@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="j" parent="@style/2jh" />
+    <style name="29h" parent="@style/2jh" />
+    <style name="168" parent="@style/10i" />
+    <style name="1aa" parent="@style/qo" />
+    <style name="2g4" parent="@style/s0" />
+    <style name="k8" parent="@style/15g" />
+    <style name="ah" parent="@style/mk" />
+    <style name="mn" parent="@style/26p" />
+</resources>

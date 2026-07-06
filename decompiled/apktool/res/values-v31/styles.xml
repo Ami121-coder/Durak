@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="11" parent="@style/1mi">
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:windowSplashScreenBackground">@null</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@null</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@null</item>
+        <item name="2ic">false</item>
+        <item name="1st">true</item>
+    </style>
+</resources>
